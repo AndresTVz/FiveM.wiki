@@ -1,3 +1,5 @@
-### FiveM Wiki
-_**You will have all the functions in the browser on the right.**_
+## FiveM Wiki
+
+### Functions
+* [spawnVehicle](https://github.com/AndresTVz/FiveM/wiki/spawnVehicle)
 
