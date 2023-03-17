@@ -17,3 +17,5 @@
 ### _Returns_
 
 _If everything is correct, it will return the generated **vehicle**, otherwise it will return **false**._
+
+[Open code function](https://github.com/AndresTVz/FiveM/blob/main/Functions/spawnVehicle.lua)
