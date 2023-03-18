@@ -16,4 +16,4 @@
 
 _If everything is correct, it will return the generated **vehicle**, otherwise it will return **false**._
 
-_**[Function](https://github.com/AndresTVz/FiveM/blob/main/Functions/spawnVehicle.lua)**_
+_**[Function](https://github.com/AndresTVz/FiveM/blob/main/LuaFunctions/spawnVehicle.lua)**_
