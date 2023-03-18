@@ -10,4 +10,4 @@
 
 * **_text_** --> _Text you want to appear_
 
-_**[Function](https://github.com/AndresTVz/FiveM/blob/main/LuaFunctions/addnotification.lua)**_
+_**[Function](https://github.com/AndresTVz/FiveM/blob/main/LuaFunctions/addNotification.lua)**_
